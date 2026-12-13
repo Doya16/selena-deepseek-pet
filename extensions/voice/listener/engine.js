@@ -23,7 +23,7 @@ function syllables(text) {
 }
 
 const DEFAULTS = {
-  wakeWords: ['赛琳娜', '爱米斯', '艾米斯', '爱密斯', '爱弥思', '艾迷斯', '爱迷斯', '艾弥斯', '埃米斯', '艾密斯', '小爱', '小艾', '晓爱'],
+  wakeWords: ['赛琳娜', '塞琳娜', '赛林娜', '塞林娜', '赛琳纳', '萨琳娜', '赛丽娜', '赛琳', '小赛'],
   requireWakeWord: true,
   vadThreshold: 0.5,
   minSilenceSeconds: 0.25,
