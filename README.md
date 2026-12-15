@@ -1,6 +1,8 @@
 <!-- README language switch -->
 [![中文](https://img.shields.io/badge/%E4%B8%AD%E6%96%87-1677ff?style=for-the-badge)](README.md) [![English](https://img.shields.io/badge/English-555555?style=for-the-badge)](README.en.md)
 
+**v1.0.9**：锁定后峰谷切换按钮不再响应点击，峰谷时刻随桌宠一起淡化；设置页可在预览中拖动峰谷时刻的位置；交互工作室可单独设置贴边藏起时是否说台词、是否显示气泡；拓展功能介绍按功能、要求、步骤、设置项、数据与限制重写；更新后同时清理下载的更新包。
+
 **v1.0.8**：峰谷时刻默认改为算力余额框左边的循环箭头（红色高峰、绿色谷时），点一下在余额和「峰 · 倒计时」之间切换，余额框大小和样式不变；修复一键更新后拓展功能介绍显示「找不到文档」、设置页打开时峰谷时刻状态不显示；拓展功能页的选中状态更清楚。
 
 **v1.0.7**：新增峰谷时刻：桌宠旁的小圆点和切换倒计时显示 DeepSeek 现在按高峰还是谷时计费，也可以放在余额框左侧；贴边探头可以单独配音；语音指令、外部程序接口、对话模型和打字输入框改为单独下载的拓展功能包，默认不下载、不启用。
@@ -40,7 +42,7 @@
 
 **系统要求**：Windows 10（1809 及以后）或 Windows 11，64 位；Windows 7 / 8 无法运行。需要先安装官方 **DeepSeek Harness** 桌面客户端，并登录、打开过一次。
 
-1. 打开 [Releases](https://github.com/Doya16/selena-deepseek-pet/releases/latest)，下载 **Selena-DeepSeek-Windows-v1.0.8.zip**。
+1. 打开 [Releases](https://github.com/Doya16/selena-deepseek-pet/releases/latest)，下载 **Selena-DeepSeek-Windows-v1.0.9.zip**。
 2. 解压：右键压缩包 →「全部解压缩」，或用 7-Zip / WinRAR 选「解压到 Selena-DeepSeek-Windows-v…\」（和压缩包同名的文件夹）。
    - 不要选「解压到当前文件夹」：压缩包里没有外层文件夹，文件会散在下载目录里。
    - 不要解压到 `C:\Program Files` 这类不能写入的位置，也不要在压缩软件里直接双击运行。
